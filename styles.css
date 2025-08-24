@@ -1,0 +1,186 @@
+@import url("https://fonts.googleapis.com/css2?family=Skranji:wght@400;700&display=swap");
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen,
+    Ubuntu, Cantarell, sans-serif;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+.sidebar {
+  flex: 0 0 40%;
+  background-image: url("images/background.jpg");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 20px 0;
+  margin-top: 40vh;
+}
+
+.logo {
+  height: 80px;
+  width: auto;
+  margin-right: 15px;
+}
+
+.logo-text {
+  font-family: "Skranji", cursive;
+  font-size: 4rem;
+  color: white;
+  font-weight: 700;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.photo-credit {
+  text-align: center;
+  padding: 10px;
+  color: white;
+  font-size: 0.8rem;
+  margin-bottom: 5px;
+}
+
+.photo-credit a {
+  color: white;
+  text-decoration: underline;
+}
+
+.main-content {
+  flex: 1;
+  background-color: #f9f9f9;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.intro-section {
+  padding: 30px 50px;
+}
+
+.intro-text {
+  font-size: 1.3rem;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 20px;
+  line-height: 1.3;
+  max-width: 600px;
+}
+
+.intro-text em {
+  font-style: italic;
+}
+
+.form-section {
+  background-color: white;
+  padding: 30px 50px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  margin-bottom: 30px;
+}
+
+.form-title {
+  font-size: 1.3rem;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 25px;
+}
+
+.form-row {
+  display: flex;
+  gap: 50px;
+  margin-bottom: 20px;
+}
+
+.input-group {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.input-group label {
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: #333;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 5px;
+}
+
+.input-group input {
+  padding: 10px;
+  border: 1px solid #e5e7eb;
+  border-radius: 4px;
+  font-size: 1rem;
+  background-color: #fff;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.input-group input:focus {
+  outline: none;
+  border-color: #4f83cc;
+  box-shadow: 0 0 0 3px rgba(79, 131, 204, 0.1);
+}
+
+.input-group input:invalid {
+  border-color: #ef4444;
+}
+
+.input-group input:invalid:focus {
+  border-color: #ef4444;
+  box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.1);
+}
+
+.button-section {
+  padding-left: 50px;
+}
+
+.create-account-btn {
+  background-color: #596d48;
+  color: white;
+  border: none;
+  padding: 15px 50px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-bottom: 30px;
+  transition: background-color 0.2s;
+}
+
+.create-account-btn:hover {
+  background-color: #4a5a3a;
+}
+
+.login-text {
+  font-size: 1rem;
+  color: #333;
+}
+
+.login-link {
+  color: #596d48;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.login-link:hover {
+  text-decoration: underline;
+}
